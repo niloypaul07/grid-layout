@@ -1,0 +1,55 @@
+.container>*{
+    background-color: rgb(205, 189, 219);
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.container{
+    display: grid;
+    gap: 20px;
+    grid-template-areas: 
+    "header header header header"
+    "navbar main main sidebar"
+    "navbar main main advertising"
+    "footer footer footer footer" ;
+}
+header{
+    grid-area: header;
+}
+nav{
+    grid-area: navbar;
+}
+main{
+    grid-area: main;
+}
+#sidebar{
+    grid-area: sidebar;
+}
+#advertising{
+    grid-area: advertising;
+}
+footer{
+    grid-area: footer;
+}
+
+@media screen and (max-width:572px){
+    .container{
+        grid-template-areas: 
+        "header"
+        "navbar"
+        "main"
+        "sidebar"
+        "advertising"
+        "footer" ;
+    }
+}
+
+@media screen and (min-width:572px) and (max-width:992px){
+    .container{
+        grid-template-areas: 
+        "header header header"
+        "navbar navbar navbar"
+        "sidebar main main"
+        "advertising footer footer" ;
+    }
+}

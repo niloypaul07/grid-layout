@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 5px;
+            grid-template-rows: repeat(6, 150px);
+
+        }
+        img{
+            width: 100%;
+            height: 100%;
+            }
+        
+        .large-image{
+            grid-column: span 6;
+            grid-row: span 2;
+        }
+        .secondary-image{
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        .third-image{
+            grid-column: span 2;
+            grid-row: span 1;
+        }
+        .fourth-image{
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+
+        @media screen and (max-width: 576px){
+            .container{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            
+
+        }
+        .large-image, .secondary-image, .third-image, .fourth-image{
+            grid-column: span 1;
+            grid-row: span 1;
+            grid-column: span 1;
+            
+        }}
+    </style>
+</head>
+
+<body>
+
+    <Section class="container">
+        <div class="large-image">
+            <img src="./images/A.jpg" alt="Photo 1" />
+        </div>
+        <div class="secondary-image">
+            <img src="./images/B.jpg" alt="Photo 1" />
+        </div>
+        <div class="secondary-image">
+            <img src="./images/C.jpg" alt="Photo 1" />
+        </div>
+        <div class="third-image">
+            <img src="./images/D.jpg" alt="Photo 1" />
+        </div>
+        <div class="third-image">
+            <img src="./images/E.jpg" alt="Photo 1" />
+        </div>
+        <div class="secondary-image">
+            <img src="./images/F.jpg" alt="Photo 1" />
+        </div>
+        <div class="fourth-image">
+            <img src="./images/G.jpg" alt="Photo 1" />
+        </div>
+        <div class="fourth-image">
+            <img src="./images/G.jpg" alt="Photo 1" />
+        </div>
+       
+        <div class="secondary-image">
+            <img src="./images/I.jpg" alt="Photo 1" />
+        </div>
+         <div class="fourth-image">
+            <img src="./images/G.jpg" alt="Photo 1" />
+        </div>
+        <div class="fourth-image">
+            <img src="./images/G.jpg" alt="Photo 1" />
+        </div>
+        
+         
+         
+
+    </Section>
+
+    
+    
+</body>
+</html>

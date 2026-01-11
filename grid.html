@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+    <style>
+        .container{
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 200px) 50px 50px ;
+        }
+        .box{
+            background-color: gray;
+            padding: 10px;
+        }
+        #sidebar{
+            grid-row: span 5;
+
+        }
+        #footer{
+            grid-column: span 3;
+        }
+        .color{
+            background-color: rgb(192, 18, 18);
+        }
+
+        @media screen and (max-width:576px) {
+
+            .container{
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                
+            }
+            #sidebar , #footer{
+                grid-row: span 1;
+                grid-column: span 1;
+
+            } 
+            
+    }
+    </style>
+</head>
+<body>
+
+    <section class="container">
+        <div class="box" id="sidebar">box-1</div>
+        <div class="box">box-2</div>
+        <div class="box">box-3</div>
+        <div class="box">box-4</div>
+        <div class="box">box-5</div>
+        <div class="box color">box-6</div>
+        <div class="box color">box-7</div>
+        <div class="box">box-8</div>
+        <div class="box color">box-9</div>
+        <div class="box color">box-10</div>
+        <div class="box" id="footer">box-11</div>
+        <div class="box" id="footer">box-12</div>
+    </section>
+    
+</body>
+</html>
